@@ -25,6 +25,7 @@
 | 修正一份新逐字稿 | `correct-transcript` |
 | 从已修正的逐字稿学习，或确认待审稿 | `learn-corrections` |
 | 咨询后更新档案、个案假设、治疗方案 | `update-case` |
+| 处理督导笔记 DOCX，标注内容并更新个案文件 | `supervision-notes` |
 | 准备下次咨询，设计具体回应 | `session-advice` |
 | 从几位来访者的资料提炼通用经验 | `distill-experience` |
 | 写一页理论知识 | `write-concept` |
